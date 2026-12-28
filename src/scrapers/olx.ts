@@ -2,8 +2,9 @@ import { Page } from 'playwright';
 import { Offer } from '../types';
 import crypto from 'crypto';
 
-const OLX_URL = 'https://www.olx.pl/nieruchomosci/mieszkania/wynajem/krakow/?search%5Bfilter_float_price%3Ato%5D=2500&search%5Bfilter_enum_rooms%5D%5B0%5D=two';
+import { settings } from '../config';
 
+const OLX_URL = settings.search_urls.olx;
 export async function scrapeOLX(page: Page): Promise<Offer[]> {
     console.log('[OLX] Zaczynam scrapowanie...');
     await page.goto(OLX_URL, { waitUntil: 'domcontentloaded', timeout: 15000 }).catch(() => {});

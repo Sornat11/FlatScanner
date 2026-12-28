@@ -1,0 +1,6 @@
+{
+  "search_urls": {
+    "olx": "https://www.olx.pl/nieruchomosci/mieszkania/wynajem/krakow/?search%5Bfilter_float_price%3Ato%5D=2500&search%5Bfilter_enum_rooms%5D%5B0%5D=two",
+    "otodom": "https://www.otodom.pl/pl/wyniki/wynajem/mieszkanie/malopolskie/krakow/krakow/krakow?priceMax=2500&roomsNumber=%5BTWO%5D&viewType=listing"
+  }
+}

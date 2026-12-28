@@ -2,8 +2,9 @@ import { Page } from 'playwright';
 import { Offer } from '../types';
 import crypto from 'crypto';
 
-const OTODOM_URL = 'https://www.otodom.pl/pl/wyniki/wynajem/mieszkanie/malopolskie/krakow/krakow/krakow?priceMax=2500&roomsNumber=%5BTWO%5D&viewType=listing';
+import { settings } from '../config';
 
+const OTODOM_URL = settings.search_urls.otodom;
 export async function scrapeOtodom(page: Page): Promise<Offer[]> {
     console.log('[Otodom] Zaczynam scrapowanie...');
     await page.goto(OTODOM_URL, { waitUntil: 'domcontentloaded', timeout: 15000 }).catch(() => {});
